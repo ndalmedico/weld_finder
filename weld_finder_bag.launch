@@ -1,0 +1,7 @@
+<launch>
+<node pkg="weld_finder" type="weld_finder" name="weld_finder" respawn="true" output="screen">
+<rosparam command="load" file="$(find weld_finder)/config/config.yaml" />
+<rosparam command="load" file="$(find weld_finder)/config/filters_demo_filter_chain.yaml" />
+  </node>
+</launch>
+

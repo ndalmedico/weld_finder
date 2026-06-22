@@ -1,0 +1,40 @@
+---
+
+/weld_map:
+#weld map resolution
+  map_resolution: 0.005
+  # map_resolution: 0.005
+#width of the weld map
+  width: 0.8
+  # width: 0.8
+#length of the weld map
+  length: 0.4
+  # length: 0.4
+#do you want all the info?
+  verbose: false
+#what is the expected weld bead width? (in meters)
+  expected_weld_width: 0.015
+#will the pointcloud be filtered before being assigned?
+  filter_pc: true
+#will there be a window showing the depth data?
+  cv_window: false
+#will the algorithm use surface fitting?
+  surface_fitting: false
+# will there be a 3 acquisition mean filter of the grid?
+  mean_filter: true
+#what is the buffer size (in cells) that will be ignored when iterating searching for valid slope cells?
+  submap_buffer: 2
+#what is the amount of past values used for standard deviation?
+  stdev_i: 5
+#will the fuzzy line have any smoothing process? (useful when ransac and regression methods are diverging too much)
+  smooth_fuzzy: true
+#radius of cells around a NaN cell which slopes will be disregarded
+  NaN_neighbor_radius: 3
+#will the algorithm force a method of line detection to be used, regardless of score? (DONT = no method, use scores; RANSAC = force ransac, WEIGHTED = force weighted regression, LINREG = force linear regression)
+  force_line_detection_method: DONT
+#how many RANSAC iterations will be used to find the best suitable line?
+  ransac_iterations: 100
+#what is the distance threshold used to assume a valid weld slope point belongs to a line candidate?
+  inlier_distance_threshold: 0.025 
+#what is the minimum amount of inliers (considering distance threshold) a RANSAC line candidate must have to be elligible?
+  ransac_min_inliers: 12
